@@ -33,5 +33,5 @@
 </p>
 
 <p>
-    see <a href="[#styles_syntax](https://github.com/Cute-Fame-Studio/GameLauncherCreator/wiki/Styles-Syntaxs-%E2%80%90-Lumi)">styles - syntax</a> to syntax reference.
+    see <a href="https://github.com/Cute-Fame-Studio/GameLauncherCreator/wiki/Styles-Syntaxs-%E2%80%90-Lumim">Styles syntax</a> - syntax</a> to syntax reference.
 </p>
